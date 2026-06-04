@@ -4,7 +4,11 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        gold: "#B79645",
+        gold: "#C8A24A",
+        acbGold: "#C8A24A",
+        acbGoldLight: "#E8CF84",
+        acbBlack: "#050505",
+        acbCharcoal: "#151515",
         silver: "#949695",
       },
     },

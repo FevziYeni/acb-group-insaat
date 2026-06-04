@@ -6,15 +6,16 @@ import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 
 const Footer: React.FC = () => {
   return (
-    <AnimatedSection className="bg-blue-950 px-6 pb-8 pt-12 text-white">
+    <AnimatedSection className="bg-acbBlack px-6 pb-8 pt-12 text-white">
       <div className="mx-auto mb-8 grid max-w-7xl grid-cols-1 gap-8 md:grid-cols-4">
         <div>
           <h3 className="text-xl font-bold mb-3 text-gold">
             {siteConfig.brandName.toUpperCase()}
           </h3>
           <p className="text-sm leading-6 text-white/70">
-            İstanbul merkezli yapı firmamız, kat karşılığı ve kentsel dönüşüm
-            projelerinde güven, kalite ve şeffaf süreç yönetimiyle hizmet verir.
+            İstanbul merkezli ACB Group & İnşaat, kat karşılığı ve kentsel
+            dönüşüm projelerinde güven, kalite ve şeffaf süreç yönetimiyle
+            hizmet verir.
           </p>
         </div>
 
@@ -80,7 +81,7 @@ const Footer: React.FC = () => {
                 aria-label="E-posta"
               >
                 <Mail size={15} aria-hidden="true" />
-                {siteConfig.email}
+                {siteConfig.emailDisplay}
               </a>
             </li>
             <li className="inline-flex items-center gap-2">
@@ -116,7 +117,7 @@ const Footer: React.FC = () => {
       </div>
 
       <div className="mx-auto max-w-7xl border-t border-white/15 pt-5 text-center text-sm text-white/60">
-        © {new Date().getFullYear()} BİZ AYDIN GRUP | İstanbul. Kat
+        © {new Date().getFullYear()} ACB GROUP & İNŞAAT | İstanbul. Kat
         karşılığı ve kentsel dönüşüm projelerinde güvenle hizmet vermektedir.
         Tüm hakları saklıdır.
       </div>

@@ -12,11 +12,11 @@ const HeroSection = () => {
     <section className="relative min-h-[680px] w-full overflow-hidden">
       <img
         src={bgImage}
-        alt="Biz Aydın Grup İstanbul kentsel dönüşüm ve konut projeleri"
+        alt="ACB Group & İnşaat kentsel dönüşüm ve konut projeleri"
         className="absolute inset-0 h-full w-full object-cover"
       />
 
-      <div className="absolute inset-0 bg-blue-950/70" />
+      <div className="absolute inset-0 bg-acbBlack/75" />
       <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(2,6,23,0.9),rgba(2,6,23,0.58),rgba(2,6,23,0.18))]" />
 
       <div className="relative z-20 mx-auto flex min-h-[680px] max-w-7xl items-center px-6 py-24 text-white">
@@ -32,8 +32,8 @@ const HeroSection = () => {
 
           <AnimatedSection>
             <p className="mt-6 max-w-2xl text-lg font-medium leading-8 text-white/85">
-              40 yıllık tecrübeyle İstanbul’da konut inşaatı, kentsel dönüşüm,
-              kat karşılığı ve anahtar teslim proje hizmetleri sunuyoruz.
+              İstanbul’da konut inşaatı, kentsel dönüşüm, kat karşılığı ve
+              anahtar teslim proje süreçlerinde güven veren çözümler sunuyoruz.
             </p>
           </AnimatedSection>
 
@@ -41,7 +41,7 @@ const HeroSection = () => {
             <div className="mt-8 flex flex-wrap gap-3">
               <button
                 onClick={() => navigate("/projects")}
-                aria-label="Biz Aydın Grup projelerini görüntüle"
+                aria-label="ACB Group & İnşaat projelerini görüntüle"
                 className="inline-flex items-center gap-2 rounded-md bg-gold px-6 py-3 font-semibold text-black transition hover:bg-white"
               >
                 Projelerimizi Gör
@@ -49,8 +49,8 @@ const HeroSection = () => {
               </button>
               <button
                 onClick={() => navigate("/contact")}
-                aria-label="Biz Aydın Grup ile iletişime geç"
-                className="rounded-md border border-white/70 px-6 py-3 font-semibold text-white transition hover:bg-white hover:text-blue-950"
+                aria-label="ACB Group & İnşaat ile iletişime geç"
+                className="rounded-md border border-white/70 px-6 py-3 font-semibold text-white transition hover:bg-white hover:text-acbBlack"
               >
                 İletişime Geç
               </button>

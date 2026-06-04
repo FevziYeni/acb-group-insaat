@@ -19,7 +19,7 @@ const FloatingContactButtons: React.FC = () => {
         href={`mailto:${siteConfig.email}`}
         aria-label="E-posta gönder"
         title="E-posta"
-        className="flex h-12 w-12 items-center justify-center rounded-full bg-blue-950 text-white shadow-lg transition hover:-translate-y-0.5 hover:shadow-xl"
+        className="flex h-12 w-12 items-center justify-center rounded-full bg-acbBlack text-white shadow-lg transition hover:-translate-y-0.5 hover:shadow-xl"
       >
         <Mail size={22} aria-hidden="true" />
       </a>

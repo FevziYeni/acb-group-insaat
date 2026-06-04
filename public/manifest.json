@@ -1,26 +1,12 @@
 {
-  "short_name": "Biz Aydın Grup",
-  "name": "Biz Aydın Grup Yapı",
+  "short_name": "ACB Group",
+  "name": "ACB Group & İnşaat Güvenal Kuyumculuk",
   "icons": [
     {
       "src": "favicon.ico",
       "sizes": "16x16 24x24 32x32 64x64",
-      "type": "image/x-icon"
-    },
-    {
-      "src": "favicon-16x16.png",
-      "sizes": "16x16",
-      "type": "image/x-icon"
-    },
-    {
-      "src": "favicon-32x32.png",
-      "sizes": "32x32",
-      "type": "image/x-icon"
-    },
-    {
-      "src": "apple-touch-icon.png",
-      "sizes": "180x180",
-      "type": "image/png"
+      "type": "image/x-icon",
+      "purpose": "any"
     }
   ],
   "start_url": "/",

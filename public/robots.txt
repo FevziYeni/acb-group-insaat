@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://xn--bizaydngrup-4zb.com/sitemap.xml
+Sitemap: https://acbgroup.com.tr/sitemap.xml

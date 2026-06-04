@@ -6,7 +6,7 @@ const features = [
   {
     icon: Handshake,
     title: "Memnuniyet Odaklı Süreç",
-    text: "Kat karşılığı ve kentsel dönüşüm projelerinde beklentileri netleştirir, süreci anlaşılır şekilde yönetiriz.",
+    text: "Kat karşılığı ve kentsel dönüşüm projelerinde beklentileri netleştirir, süreci anlaşılır ve güven veren şekilde yönetiriz.",
   },
   {
     icon: Clock3,
@@ -16,7 +16,7 @@ const features = [
   {
     icon: ShieldCheck,
     title: "Güvenilirlik ve Tecrübe",
-    text: "40+ yıllık tecrübemizle güvenli, kaliteli ve uzun ömürlü yaşam alanları üretiriz.",
+    text: "ACB Group & İnşaat anlayışıyla güvenli, kaliteli ve uzun ömürlü yaşam alanları üretiriz.",
   },
 ];
 
@@ -28,7 +28,7 @@ const FeaturesSection = () => {
           <p className="text-sm font-bold uppercase text-gold">
             Neden Biz?
           </p>
-          <h2 className="mt-3 text-4xl font-extrabold text-blue-950 md:text-5xl">
+          <h2 className="mt-3 text-4xl font-extrabold text-acbBlack md:text-5xl">
             Güven, planlama ve kaliteyi aynı süreçte buluşturuyoruz.
           </h2>
         </div>
@@ -38,10 +38,10 @@ const FeaturesSection = () => {
               key={title}
               className="rounded-lg border border-slate-300 bg-white/90 p-6 shadow-lg shadow-slate-900/10"
             >
-              <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-md bg-blue-950 text-gold">
+              <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-md bg-acbBlack text-gold">
                 <Icon size={24} aria-hidden="true" />
               </div>
-              <h3 className="text-xl font-bold text-blue-950">{title}</h3>
+              <h3 className="text-xl font-bold text-acbBlack">{title}</h3>
               <p className="mt-3 leading-7 text-slate-700">{text}</p>
             </article>
           ))}

@@ -8,7 +8,7 @@ import {
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
-import Project from "./pages/project";
+import Project from "./pages/Projects";
 import Navbar from "./components/Navbar";
 import Footer from "./components/footer";
 import FloatingContactButtons from "./components/FloatingContactButtons";
@@ -65,7 +65,7 @@ const App: React.FC = () => {
 
   return (
     <HelmetProvider>
-      <div className="relative min-h-screen w-full max-w-full bg-[#f7f7f2]">
+      <div className="relative min-h-screen w-full max-w-full bg-[#f6f2e8]">
         <div className="pointer-events-none fixed inset-0 z-0 overflow-hidden">
           <img
             src={bgImage}
@@ -74,7 +74,7 @@ const App: React.FC = () => {
             className="h-full w-full select-none object-cover opacity-70"
           />
         </div>
-        <div className="pointer-events-none fixed inset-0 z-0 bg-white/20" />
+        <div className="pointer-events-none fixed inset-0 z-0 bg-[#f6f2e8]/35" />
         <Router>
           <div className="relative z-10">
             <ScrollToTop />

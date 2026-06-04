@@ -24,12 +24,12 @@ const ContactForm: React.FC = () => {
     event.preventDefault();
 
     if (!form.name.trim() || !form.phone.trim() || !form.message.trim()) {
-      setStatus("Lutfen ad, telefon ve mesaj alanlarini doldurun.");
+      setStatus("Lütfen ad, telefon ve mesaj alanlarını doldurun.");
       return;
     }
 
     const message = [
-      "Merhaba Biz Aydin Grup, web sitesi formundan iletisim talebim var.",
+      "Merhaba ACB Group & İnşaat, web sitesi formundan iletişim talebim var.",
       "",
       `Ad Soyad: ${form.name}`,
       `Telefon: ${form.phone}`,
@@ -43,7 +43,7 @@ const ContactForm: React.FC = () => {
       siteConfig.whatsappNumber
     }?text=${encodeURIComponent(message)}`;
 
-    setStatus("WhatsApp mesajiniz hazirlaniyor.");
+    setStatus("WhatsApp mesajınız hazırlanıyor.");
     window.location.href = whatsappUrl;
   };
 
@@ -57,9 +57,9 @@ const ContactForm: React.FC = () => {
           <MessageCircle size={20} aria-hidden="true" />
         </div>
         <div>
-          <h2 className="text-2xl font-bold">Iletisime Gecin</h2>
+          <h2 className="text-2xl font-bold">İletişime Geçin</h2>
           <p className="text-sm text-slate-600">
-            Projeniz icin kisa bir not birakin, WhatsApp uzerinden ulasalim.
+            Projeniz için kısa bir not bırakın, WhatsApp üzerinden ulaşalım.
           </p>
         </div>
       </div>
@@ -71,7 +71,7 @@ const ContactForm: React.FC = () => {
             name="name"
             value={form.name}
             onChange={updateField}
-            className="mt-2 w-full min-w-0 rounded-md border border-slate-300 px-4 py-3 outline-none transition focus:border-blue-900 focus:ring-2 focus:ring-blue-900/20"
+            className="mt-2 w-full min-w-0 rounded-md border border-slate-300 px-4 py-3 outline-none transition focus:border-gold focus:ring-2 focus:ring-gold/25"
             autoComplete="name"
             required
           />
@@ -82,7 +82,7 @@ const ContactForm: React.FC = () => {
             name="phone"
             value={form.phone}
             onChange={updateField}
-            className="mt-2 w-full min-w-0 rounded-md border border-slate-300 px-4 py-3 outline-none transition focus:border-blue-900 focus:ring-2 focus:ring-blue-900/20"
+            className="mt-2 w-full min-w-0 rounded-md border border-slate-300 px-4 py-3 outline-none transition focus:border-gold focus:ring-2 focus:ring-gold/25"
             autoComplete="tel"
             required
           />
@@ -96,7 +96,7 @@ const ContactForm: React.FC = () => {
           name="email"
           value={form.email}
           onChange={updateField}
-          className="mt-2 w-full min-w-0 rounded-md border border-slate-300 px-4 py-3 outline-none transition focus:border-blue-900 focus:ring-2 focus:ring-blue-900/20"
+          className="mt-2 w-full min-w-0 rounded-md border border-slate-300 px-4 py-3 outline-none transition focus:border-gold focus:ring-2 focus:ring-gold/25"
           autoComplete="email"
         />
       </label>
@@ -108,7 +108,7 @@ const ContactForm: React.FC = () => {
           value={form.message}
           onChange={updateField}
           rows={5}
-          className="mt-2 w-full min-w-0 resize-none rounded-md border border-slate-300 px-4 py-3 outline-none transition focus:border-blue-900 focus:ring-2 focus:ring-blue-900/20"
+          className="mt-2 w-full min-w-0 resize-none rounded-md border border-slate-300 px-4 py-3 outline-none transition focus:border-gold focus:ring-2 focus:ring-gold/25"
           required
         />
       </label>
@@ -118,7 +118,7 @@ const ContactForm: React.FC = () => {
         className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-md bg-[#25D366] px-5 py-3 font-semibold text-white transition hover:bg-[#1ebe5d]"
       >
         <Send size={18} aria-hidden="true" />
-        WhatsApp'a Gonder
+        WhatsApp'a Gönder
       </button>
 
       {status && (

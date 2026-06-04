@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-import LOGO from "../assets/LOGOK.jpg";
+import LOGO from "../assets/logo.png";
 import { Progress } from "./ui/progress";
 
 const PageLoader = () => {
@@ -20,7 +20,7 @@ const PageLoader = () => {
 
   return (
     <div
-      className="pointer-events-none fixed inset-0 z-[9999] flex items-center justify-center overflow-hidden bg-[#f7f7f2] px-6 text-slate-950"
+      className="pointer-events-none fixed inset-0 z-[9999] flex items-center justify-center overflow-hidden bg-[#f6f2e8] px-6 text-slate-950"
       role="status"
       aria-live="polite"
       aria-label="Sayfa yükleniyor"
@@ -29,18 +29,18 @@ const PageLoader = () => {
       <div className="absolute inset-0 bg-[linear-gradient(135deg,rgba(15,23,42,0.08),rgba(255,255,255,0)_42%,rgba(183,150,69,0.16))]" />
 
       <div className="relative flex w-full max-w-md flex-col items-center text-center">
-        <div className="mb-7 flex h-44 w-44 items-center justify-center rounded-full border border-gold/30 bg-white shadow-2xl shadow-slate-900/10 sm:h-52 sm:w-52">
+        <div className="mb-7 flex w-full max-w-xs items-center justify-center px-4 py-5 sm:max-w-sm">
           <img
             src={LOGO}
-            alt="Biz Aydın Grup Yapı"
-            className="h-36 w-36 object-contain sm:h-44 sm:w-44"
+            alt="ACB Group & İnşaat Güvenal Kuyumculuk"
+            className="h-28 w-full object-contain sm:h-36"
           />
         </div>
 
         <p className="text-xs font-bold uppercase tracking-[0.26em] text-gold">
-          Biz Aydın Grup
+          ACB Group & İnşaat
         </p>
-        <h1 className="mt-3 text-2xl font-extrabold text-blue-950 sm:text-3xl">
+        <h1 className="mt-3 text-2xl font-extrabold text-acbBlack sm:text-3xl">
           Sayfa hazırlanıyor
         </h1>
         <p className="mt-3 max-w-sm text-sm leading-6 text-slate-600">

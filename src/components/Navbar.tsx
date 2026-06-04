@@ -1,8 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
-import LOGO from "../assets/LOGOK.jpg";
+import LOGO from "../assets/logo.png";
 import { Button } from "../components/ui/Button";
-import { Separator } from "@radix-ui/react-separator";
 import { Mail, Menu, MessageCircle } from "lucide-react";
 import { siteConfig } from "../config/site";
 
@@ -30,59 +29,42 @@ const Navbar: React.FC = () => {
 
   return (
     <div className="sticky left-0 top-0 z-50 w-full">
-      <nav className="w-full bg-white/95 shadow-sm backdrop-blur-md">
+      <nav className="w-full border-b border-gold/25 bg-acbBlack/95 shadow-sm backdrop-blur-md">
         <header className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3">
-          <div className="flex items-center gap-4">
+          <div className="flex items-center">
             <img
               src={LOGO}
-              alt="Biz Aydın Grup logosu"
-              className="h-16 w-16 cursor-pointer object-contain"
+              alt="ACB Group & İnşaat Güvenal Kuyumculuk logosu"
+              className="h-14 w-40 cursor-pointer object-contain sm:h-16 sm:w-48"
               onClick={() => handleNavigate("/")}
             />
-
-            <Separator
-              orientation="vertical"
-              className="hidden h-12 w-px bg-gold/60 sm:block"
-            />
-
-            <div
-              className="flex cursor-pointer flex-col leading-tight"
-              onClick={() => handleNavigate("/")}
-            >
-              <span className="text-lg font-bold text-blue-950 sm:text-xl">
-                BİZ AYDIN GRUP
-              </span>
-              <span className="hidden text-xs font-semibold uppercase tracking-[0.18em] text-gold sm:block">
-                Yapı
-              </span>
-            </div>
           </div>
 
           <div className="hidden items-center space-x-4 md:flex">
             <Button
               onClick={() => handleNavigate("/")}
-              className="bg-transparent text-sm text-blue-950 shadow-none hover:bg-blue-950 hover:text-white"
+              className="bg-transparent text-sm text-white shadow-none hover:bg-gold hover:text-black"
             >
               Anasayfa
             </Button>
 
             <Button
               onClick={() => handleNavigate("/projects")}
-              className="bg-transparent text-sm text-blue-950 shadow-none hover:bg-blue-950 hover:text-white"
+              className="bg-transparent text-sm text-white shadow-none hover:bg-gold hover:text-black"
             >
               Projelerimiz
             </Button>
 
             <Button
               onClick={() => handleNavigate("/about")}
-              className="bg-transparent text-sm text-blue-950 shadow-none hover:bg-blue-950 hover:text-white"
+              className="bg-transparent text-sm text-white shadow-none hover:bg-gold hover:text-black"
             >
               Hakkımızda
             </Button>
 
             <Button
               onClick={() => handleNavigate("/contact")}
-              className="bg-blue-950 text-sm text-white hover:bg-gold hover:text-black"
+              className="bg-gold text-sm text-black hover:bg-white"
             >
               İletişim
             </Button>
@@ -111,7 +93,7 @@ const Navbar: React.FC = () => {
           <div className="md:hidden">
             <button
               onClick={() => setDrawerOpen(true)}
-              className="text-blue-950"
+              className="text-gold"
               aria-label="Menüyü aç"
               type="button"
             >
@@ -122,7 +104,7 @@ const Navbar: React.FC = () => {
       </nav>
 
       <Drawer open={drawerOpen} onOpenChange={setDrawerOpen} direction="right">
-        <DrawerContent className="bg-blue-950 text-white">
+        <DrawerContent className="bg-acbBlack text-white">
           <DrawerHeader>
             <DrawerTitle className="text-xl font-bold text-white">
               Menü

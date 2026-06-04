@@ -11,8 +11,8 @@ export interface Project {
 export const ourProjects: Project[] = [
   {
     id: 1,
-    title: "Aydın Park Evleri",
-    description: "İstanbul’da tamamlanan modern konut projesi.",
+    title: "ACB Park Evleri",
+    description: "İstanbul’da geliştirilen modern konut projesi.",
     date: "2024-06-15",
     image: "/projects/aydin-park-evleri.jpg",
   },

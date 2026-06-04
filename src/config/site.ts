@@ -1,18 +1,19 @@
 const whatsappMessage =
-  "Merhaba Biz Aydın Grup, projem hakkında bilgi almak istiyorum.";
+  "Merhaba ACB Group & İnşaat, projem hakkında bilgi almak istiyorum.";
 
 export const siteConfig = {
-  brandName: "Biz Aydın Grup",
-  legalName: "Biz Aydın Grup Yapı",
-  slogan: "Bizimle Aydınlanın",
-  url: "https://xn--bizaydngrup-4zb.com",
-  readableUrl: "bizaydıngrup.com",
-  email: "info@bizaydingrup.com",
-  phoneDisplay: "+90 (532) 405 46 77",
-  phoneHref: "+905324054677",
-  whatsappNumber: "905324054677",
+  brandName: "ACB Group & İnşaat",
+  legalName: "ACB Group & İnşaat Güvenal Kuyumculuk",
+  slogan: "Yuvanız Güvenal'tında",
+  url: "https://acbgroup.com.tr",
+  readableUrl: "acbgroup.com.tr",
+  email: "info@acbgroup.com.tr",
+  emailDisplay: "İnfo@acbgroup.com.tr",
+  phoneDisplay: "+90 (533) 472 45 45",
+  phoneHref: "+905334724545",
+  whatsappNumber: "905334724545",
   whatsappMessage,
-  whatsappUrl: `https://wa.me/905324054677?text=${encodeURIComponent(
+  whatsappUrl: `https://wa.me/905334724545?text=${encodeURIComponent(
     whatsappMessage
   )}`,
   address: "Güngören / İstanbul",
@@ -32,7 +33,7 @@ export const localBusinessSchema = {
     "@type": "PostalAddress",
     addressLocality: siteConfig.addressLocality,
     addressRegion: siteConfig.addressRegion,
-    addressCountry: "TR",
+  addressCountry: "TR",
   },
   areaServed: ["İstanbul", "Güngören", "Kartal", "Zeytinburnu", "Bahçelievler"],
   serviceType: [

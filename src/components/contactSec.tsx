@@ -7,13 +7,13 @@ import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 const ContactSection = () => {
   return (
     <AnimatedSection className="bg-white/45 px-6 py-20 backdrop-blur-[1px]">
-      <div className="mx-auto grid max-w-7xl grid-cols-1 overflow-hidden rounded-lg bg-blue-950 shadow-2xl shadow-slate-900/15 lg:grid-cols-[0.95fr_1.05fr]">
+      <div className="mx-auto grid max-w-7xl grid-cols-1 overflow-hidden rounded-lg bg-acbBlack shadow-2xl shadow-slate-900/15 lg:grid-cols-[0.95fr_1.05fr]">
         <div className="p-8 text-white md:p-10">
           <p className="text-sm font-bold uppercase text-gold">
             İletişim
           </p>
           <h1 className="mt-3 text-4xl font-extrabold md:text-5xl">
-            Projeniz için ilk adımı birlikte atalım.
+            Projeniz için ilk adımı güvenle atalım.
           </h1>
           <p className="mt-5 leading-8 text-white/75">
             Kentsel dönüşüm, kat karşılığı proje veya konut inşaatı talepleriniz
@@ -25,7 +25,7 @@ const ContactSection = () => {
               <MapPin className="mt-1 text-gold" size={22} aria-hidden="true" />
               <div>
                 <h2 className="font-semibold">Adres</h2>
-                <p className="text-white/75" aria-label="Biz Aydın Grup ofis adresi">
+                <p className="text-white/75" aria-label="ACB Group & İnşaat ofis adresi">
                   {siteConfig.address} merkezli ekibimizle İstanbul genelinde
                   proje görüşmeleri yapıyoruz.
                 </p>
@@ -73,7 +73,7 @@ const ContactSection = () => {
             <a
               href={`mailto:${siteConfig.email}`}
               aria-label="E-posta göndermek için tıkla"
-              className="inline-flex items-center gap-2 rounded-md border border-white/60 px-6 py-3 font-semibold text-white transition hover:bg-white hover:text-blue-950"
+              className="inline-flex items-center gap-2 rounded-md border border-white/60 px-6 py-3 font-semibold text-white transition hover:bg-white hover:text-acbBlack"
             >
               <Mail size={18} aria-hidden="true" />
               E-posta
@@ -83,7 +83,7 @@ const ContactSection = () => {
         <div className="relative min-h-[420px] overflow-hidden bg-slate-100 lg:min-h-full">
           <img
             src={iletişim}
-            alt="Biz Aydın Grup iletişim görseli"
+            alt="ACB Group & İnşaat iletişim görseli"
             className="absolute inset-0 h-full w-full object-fill"
           />
         </div>
